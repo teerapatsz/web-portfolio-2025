@@ -2,19 +2,19 @@ export default function Skills() {
   const skillCategories = [
     {
       title: "Programming Languages",
-      skills: ["JavaScript", "Java", "C++", "Python", "SQL"],
+      skills: ["JavaScript", "Java", "C++", "Python", "SQL", "PHP"],
     },
     {
       title: "Frontend",
-      skills: ["React", "React Native", "Next.js"],
+      skills: ["React", "React Native", "Next.js", "Angular"],
     },
     {
       title: "Backend",
-      skills: ["Node.js", "Express.js", "Nest.js", "Flask"],
+      skills: ["Node.js", "Express.js", "Nest.js", "Flask", "Laravel"],
     },
     {
       title: "Tools & Databases",
-      skills: ["YOLO", "Docker", "PostgreSQL", "MySQL"],
+      skills: ["YOLO", "Docker", "PostgreSQL", "MySQL", "MongoDB"],
     },
   ]
 

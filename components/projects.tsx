@@ -1,9 +1,18 @@
-"use client"
+"use client";
 
-import Image from "next/image"
+import Image from "next/image";
 
 export default function Projects() {
   const projects = [
+    {
+      title: "MiniTasky – Task Management Application",
+      description:
+        "A task management application that allows users to create, assign, and track tasks with due dates and priority levels.",
+      tech: ["Angular", "Laravel", "MongoDB"],
+      focus: "Task Management",
+      image: "/minitasky-icon.png",
+      nav: "https://mini-task-project-frontend.vercel.app",
+    },
     {
       title: "IT Asset Visualization Web Application",
       description:
@@ -36,11 +45,13 @@ export default function Projects() {
       focus: "E-commerce Platform",
       image: "/trader-web-app.png",
     },
-  ]
+  ];
 
   return (
     <section id="projects" className="py-20 px-12 border-b border-border">
-      <h3 className="text-3xl font-semibold text-foreground mb-12 animate-slideUp">Projects</h3>
+      <h3 className="text-3xl font-semibold text-foreground mb-12 animate-slideUp">
+        Projects
+      </h3>
       <div className="max-w-4xl space-y-8">
         {projects.map((project, idx) => (
           <div
@@ -67,7 +78,9 @@ export default function Projects() {
                   <h4 className="text-xl font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
                     {project.title}
                   </h4>
-                  <p className="text-foreground text-base leading-relaxed mb-4 opacity-90">{project.description}</p>
+                  <p className="text-foreground text-base leading-relaxed mb-4 opacity-90">
+                    {project.description}
+                  </p>
                 </div>
 
                 <div>
@@ -81,7 +94,21 @@ export default function Projects() {
                       </span>
                     ))}
                   </div>
-                  <p className="text-sm text-primary font-500">{project.company || project.focus}</p>
+                  <p className="text-sm text-primary font-500">
+                    {project.company || project.focus}
+                  </p>
+                  {project.nav && (
+                    <a
+                      href={project.nav}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-block"
+                    >
+                      <button className="px-4 py-2 bg-primary text-primary-foreground rounded-lg font-500 hover:opacity-90 transition-opacity">
+                        View Demo Project
+                      </button>
+                    </a>
+                  )}
                 </div>
               </div>
             </div>
@@ -89,5 +116,5 @@ export default function Projects() {
         ))}
       </div>
     </section>
-  )
+  );
 }
